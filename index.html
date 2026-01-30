@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | Premium Mobile Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <main class="container">
+        <header>
+            <div class="logo">ZEPHYR ACCESSORIES</div>
+        </header>
+
+        <section class="hero">
+            <h1 class="fade-in-up">The Future of <span class="highlight">Connectivity</span></h1>
+            <p class="subtitle fade-in-up delay-1">Premium mobile gear. Arriving Feb 1, 2026.</p>
+            
+            <div class="timer-container fade-in-up delay-2">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+
+            <div class="notify-section fade-in-up delay-3">
+                <p>Be the first to know.</p>
+                <form class="notify-form" onsubmit="event.preventDefault(); alert('Thank you! You will be notified.');">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Notify Me</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Zephyr Accessories. All rights reserved.</p>
+        </footer>
+    </main>
+</body>
+</html>
